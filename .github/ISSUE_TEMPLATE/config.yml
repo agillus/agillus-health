@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Security Vulnerability
+    url: https://github.com/agillus/agillus-health/blob/main/SECURITY.md
+    about: Report security issues privately, not via public issues
+  - name: 💬 Questions & Discussions
+    url: https://github.com/agillus/agillus-health/discussions
+    about: Ask questions or discuss ideas in Discussions, not Issues
+  - name: 📧 Email Support
+    url: mailto:weslley.capelari@gmail.com
+    about: Email for private matters or complex issues
